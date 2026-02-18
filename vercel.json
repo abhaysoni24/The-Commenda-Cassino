@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/hubspot/sync",
+      "schedule": "0 23 * * 4"
+    },
+    {
+      "path": "/api/hubspot/sync",
+      "schedule": "0 22 * * *"
+    }
+  ]
+}

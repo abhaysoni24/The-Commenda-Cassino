@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: #fffefc;
+    --foreground: #14120f;
+    --muted: #f7f8f9;
+    --muted-foreground: #575760;
+    --border: #e4e5e7;
+    --ring: #14120f;
+    --radius: 8px;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #fffefc;
+    color: #14120f;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.2px;
+  }
+}
