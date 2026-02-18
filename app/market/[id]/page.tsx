@@ -105,7 +105,7 @@ export default async function MarketPage({ params }: { params: { id: string } })
         </Card>
       )}
 
-      <MarketBetSection market={market} userBet={userBet} />
+      <MarketBetSection market={market} userBet={userBet ?? null} />
 
       {market.status === 'resolved' && (
         <Card className="border-green-500/30 bg-green-500/5">
