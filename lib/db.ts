@@ -266,10 +266,10 @@ function parseMarketRow(row: Record<string, unknown>): BetMarket {
   return {
     ...row,
     options,
-    close_time: row.close_time as string | null ?? null,
+    close_time: (row.close_time as string | null) ?? null,
     target_value: row.target_value != null ? Number(row.target_value) : null,
     actual_value: row.actual_value != null ? Number(row.actual_value) : null,
-  } as BetMarket;
+  } as unknown as BetMarket;
 }
 
 export function getMarketById(id: string): BetMarket | undefined {
